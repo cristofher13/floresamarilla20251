@@ -1,1 +1,1 @@
-Descargar toda la carpeta en ZIP Para que se pueda editar . xd
+Descargar toda la carpeta en ZIP Para que se pueda editar
